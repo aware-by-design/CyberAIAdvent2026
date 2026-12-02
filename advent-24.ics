@@ -73,14 +73,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:door-02-advent-2026@cyber-advent-calendar
 DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261202T061400Z
 DTSTART:20261202T073000Z
 DTEND:20261202T073500Z
 SUMMARY:Door 2: Length beats complexity
-DESCRIPTION:Elves write the longest wish lists at the North Pole\, and for 
- good reason. Door 2 unwraps the password habit the experts now recommend.\
- n\nDoor 2 opens on Wednesday 2 December at 08:29 CET. Today’s DO\, DON
- ’T and lesson appear here when the door opens.\n\nOpen the calendar: htt
- ps://aware-by-design.github.io/CyberAIAdvent2026/?day=2&mode=advent
+DESCRIPTION:DO: Use long passphrases and a password manager - one unique pa
+ ssword for every account.\nDON’T: Reuse passwords. IT: don’t force sch
+ eduled resets - require a change when there’s evidence of compromise.\n\
+ nLesson learnt (23andMe\, Oct 2023): Credential stuffing with reused passw
+ ords opened about 14\,000 accounts - and\, through a sharing feature\, exp
+ osed profile data of about 6.9 million users.\n\nOpen the door: https://aw
+ are-by-design.github.io/CyberAIAdvent2026/?day=2&mode=advent
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  tation" width="100%" cellpadding="0" cellspacing="0" border="0" style="fon
  t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;background:#F5F1E8\;"><
@@ -89,32 +92,37 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  600px\;width:100%\;background:#FFFFFF\;border:1px solid #E2DACB\;border-ra
  dius:12px\;"><tr><td style="padding:0\;"><a href="https://aware-by-design.
  github.io/CyberAIAdvent2026/?day=2&amp\;mode=advent"><img src="https://awa
- re-by-design.github.io/CyberAIAdvent2026/img/doors/closed-02.jpg" width="6
- 00" height="300" alt="Door 2: Length beats complexity\, waiting to be open
- ed" style="display:block\;width:100%\;max-width:600px\;height:auto\;border
- :0\;border-radius:12px 12px 0 0\;"></a></td></tr><tr><td style="padding:20
- px 24px 4px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#
- 5A5060\;font-size:13px\;letter-spacing:.04em\;">Wednesday 2 December 2026 
- · opens at 08:29 CET</td></tr><tr><td style="padding:4px 24px 12px\;font-
- family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-size:
- 24px\;line-height:1.25\;font-weight:bold\;">Door 2: Length beats complexit
- y</td></tr><tr><td style="padding:0 24px 14px\;font-family:'Segoe UI'\,Hel
- vetica\,Arial\,sans-serif\;font-size:16px\;line-height:1.55\;color:#1C1720
- \;">Elves write the longest wish lists at the North Pole\, and for good re
- ason. Door 2 unwraps the password habit the experts now recommend.</td></
- tr><tr><td style="padding:0 24px 18px\;font-family:'Segoe UI'\,Helvetica\,
- Arial\,sans-serif\;font-size:14px\;line-height:1.5\;color:#5A5060\;">Today
- ’s DO\, DON’T and lesson appear here when the door opens.</td></tr><tr
- ><td style="padding:0 24px 22px\;"><table role="presentation" cellpadding=
- "0" cellspacing="0" border="0"><tr><td style="background:#102C30\;border-r
- adius:999px\;"><a href="https://aware-by-design.github.io/CyberAIAdvent202
- 6/?day=2&amp\;mode=advent" style="display:inline-block\;padding:12px 22px\
- ;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:15px\;fon
- t-weight:bold\;color:#F5F1E8\;text-decoration:none\;">Open the calendar &r
- arr\;</a></td></tr></table></td></tr></table></td></tr></table></body></ht
- ml>
+ re-by-design.github.io/CyberAIAdvent2026/img/doors/door-02.jpg" width="600
+ " height="300" alt="Door 2: Length beats complexity" style="display:block\
+ ;width:100%\;max-width:600px\;height:auto\;border:0\;border-radius:12px 12
+ px 0 0\;"></a></td></tr><tr><td style="padding:20px 24px 4px\;font-family:
+ 'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5A5060\;font-size:13px\;l
+ etter-spacing:.04em\;">Wednesday 2 December 2026 · 08:30 CET · 5 minutes
+ </td></tr><tr><td style="padding:4px 24px 12px\;font-family:'Segoe UI'\,He
+ lvetica\,Arial\,sans-serif\;color:#102C30\;font-size:24px\;line-height:1.2
+ 5\;font-weight:bold\;">Door 2: Length beats complexity</td></tr><tr><td st
+ yle="padding:0 24px 10px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-s
+ erif\;font-size:16px\;line-height:1.5\;color:#1C1720\;"><strong style="col
+ or:#17566A\;">DO:</strong> Use long passphrases and a password manager - o
+ ne unique password for every account.</td></tr><tr><td style="padding:0 24
+ px 14px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:1
+ 6px\;line-height:1.5\;color:#1C1720\;"><strong style="color:#A8323A\;">DON
+ ’T:</strong> Reuse passwords. IT: don’t force scheduled resets - requi
+ re a change when there’s evidence of compromise.</td></tr><tr><td style=
+ "padding:0 24px 18px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif
+ \;font-size:14px\;line-height:1.5\;color:#3A3440\;"><strong>Lesson learnt<
+ /strong> (23andMe\, Oct 2023): Credential stuffing with reused passwords o
+ pened about 14\,000 accounts - and\, through a sharing feature\, exposed p
+ rofile data of about 6.9 million users.</td></tr><tr><td style="padding:0 
+ 24px 22px\;"><table role="presentation" cellpadding="0" cellspacing="0" bo
+ rder="0"><tr><td style="background:#102C30\;border-radius:999px\;"><a href
+ ="https://aware-by-design.github.io/CyberAIAdvent2026/?day=2&amp\;mode=adv
+ ent" style="display:inline-block\;padding:12px 22px\;font-family:'Segoe UI
+ '\,Helvetica\,Arial\,sans-serif\;font-size:15px\;font-weight:bold\;color:#
+ F5F1E8\;text-decoration:none\;">Open door 2 &rarr\;</a></td></tr></table><
+ /td></tr></table></td></tr></table></body></html>
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://aware-by-design
- .github.io/CyberAIAdvent2026/img/doors/closed-02.jpg
+ .github.io/CyberAIAdvent2026/img/doors/door-02.jpg
 URL:https://aware-by-design.github.io/CyberAIAdvent2026/?day=2&mode=advent
 TRANSP:TRANSPARENT
 BEGIN:VALARM
