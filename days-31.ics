@@ -255,14 +255,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:door-05-full-2026@cyber-advent-calendar
 DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261205T061400Z
 DTSTART:20261205T073000Z
 DTEND:20261205T073500Z
 SUMMARY:Door 5: Parcel panic
-DESCRIPTION:The doorbell\, the courier\, the “we missed you” text. In p
- arcel season\, Door 5 helps you tell the real delivery from the trap.\n\nD
- oor 5 opens on Saturday 5 December at 08:29 CET. Today’s DO\, DON’T an
- d lesson appear here when the door opens.\n\nOpen the calendar: https://aw
- are-by-design.github.io/CyberAIAdvent2026/?day=5&mode=full
+DESCRIPTION:DO: Track deliveries in the courier’s own app\, or type its w
+ eb address yourself.\nDON’T: Tap “missed delivery”\, “customs fee
+ ” or “unpaid toll” links in text messages.\n\nLesson learnt (FBI IC3
+ \, Apr 2024): The FBI warned of mass texts demanding small “unpaid toll
+ ” fees. The links led to look-alike sites built to steal card and person
+ al details.\n\nOpen the door: https://aware-by-design.github.io/CyberAIAdv
+ ent2026/?day=5&mode=full
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  tation" width="100%" cellpadding="0" cellspacing="0" border="0" style="fon
  t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;background:#F5F1E8\;"><
@@ -271,31 +274,36 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  600px\;width:100%\;background:#FFFFFF\;border:1px solid #E2DACB\;border-ra
  dius:12px\;"><tr><td style="padding:0\;"><a href="https://aware-by-design.
  github.io/CyberAIAdvent2026/?day=5&amp\;mode=full"><img src="https://aware
- -by-design.github.io/CyberAIAdvent2026/img/doors/closed-05.jpg" width="600
- " height="300" alt="Door 5: Parcel panic\, waiting to be opened" style="di
- splay:block\;width:100%\;max-width:600px\;height:auto\;border:0\;border-ra
- dius:12px 12px 0 0\;"></a></td></tr><tr><td style="padding:20px 24px 4px\;
- font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5A5060\;font-
- size:13px\;letter-spacing:.04em\;">Saturday 5 December 2026 · opens at 08
- :29 CET</td></tr><tr><td style="padding:4px 24px 12px\;font-family:'Segoe 
- UI'\,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-size:24px\;line-hei
- ght:1.25\;font-weight:bold\;">Door 5: Parcel panic</td></tr><tr><td style=
- "padding:0 24px 14px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif
- \;font-size:16px\;line-height:1.55\;color:#1C1720\;">The doorbell\, the co
- urier\, the “we missed you” text. In parcel season\, Door 5 helps you
-  tell the real delivery from the trap.</td></tr><tr><td style="padding:0 2
- 4px 18px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:
- 14px\;line-height:1.5\;color:#5A5060\;">Today’s DO\, DON’T and lesson 
- appear here when the door opens.</td></tr><tr><td style="padding:0 24px 22
- px\;"><table role="presentation" cellpadding="0" cellspacing="0" border="0
- "><tr><td style="background:#102C30\;border-radius:999px\;"><a href="https
- ://aware-by-design.github.io/CyberAIAdvent2026/?day=5&amp\;mode=full" styl
- e="display:inline-block\;padding:12px 22px\;font-family:'Segoe UI'\,Helvet
- ica\,Arial\,sans-serif\;font-size:15px\;font-weight:bold\;color:#F5F1E8\;t
- ext-decoration:none\;">Open the calendar &rarr\;</a></td></tr></table></td
- ></tr></table></td></tr></table></body></html>
+ -by-design.github.io/CyberAIAdvent2026/img/doors/door-05.jpg" width="600" 
+ height="300" alt="Door 5: Parcel panic" style="display:block\;width:100%\;
+ max-width:600px\;height:auto\;border:0\;border-radius:12px 12px 0 0\;"></a
+ ></td></tr><tr><td style="padding:20px 24px 4px\;font-family:'Segoe UI'\,H
+ elvetica\,Arial\,sans-serif\;color:#5A5060\;font-size:13px\;letter-spacing
+ :.04em\;">Saturday 5 December 2026 · 08:30 CET · 5 minutes</td></tr><tr>
+ <td style="padding:4px 24px 12px\;font-family:'Segoe UI'\,Helvetica\,Arial
+ \,sans-serif\;color:#102C30\;font-size:24px\;line-height:1.25\;font-weight
+ :bold\;">Door 5: Parcel panic</td></tr><tr><td style="padding:0 24px 10px\
+ ;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:16px\;lin
+ e-height:1.5\;color:#1C1720\;"><strong style="color:#17566A\;">DO:</strong
+ > Track deliveries in the courier’s own app\, or type its web address yo
+ urself.</td></tr><tr><td style="padding:0 24px 14px\;font-family:'Segoe UI
+ '\,Helvetica\,Arial\,sans-serif\;font-size:16px\;line-height:1.5\;color:#1
+ C1720\;"><strong style="color:#A8323A\;">DON’T:</strong> Tap “missed d
+ elivery”\, “customs fee” or “unpaid toll” links in text messages
+ .</td></tr><tr><td style="padding:0 24px 18px\;font-family:'Segoe UI'\,Hel
+ vetica\,Arial\,sans-serif\;font-size:14px\;line-height:1.5\;color:#3A3440\
+ ;"><strong>Lesson learnt</strong> (FBI IC3\, Apr 2024): The FBI warned of 
+ mass texts demanding small “unpaid toll” fees. The links led to look-a
+ like sites built to steal card and personal details.</td></tr><tr><td styl
+ e="padding:0 24px 22px\;"><table role="presentation" cellpadding="0" cells
+ pacing="0" border="0"><tr><td style="background:#102C30\;border-radius:999
+ px\;"><a href="https://aware-by-design.github.io/CyberAIAdvent2026/?day=5&
+ amp\;mode=full" style="display:inline-block\;padding:12px 22px\;font-famil
+ y:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:15px\;font-weight:bo
+ ld\;color:#F5F1E8\;text-decoration:none\;">Open door 5 &rarr\;</a></td></t
+ r></table></td></tr></table></td></tr></table></body></html>
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://aware-by-design
- .github.io/CyberAIAdvent2026/img/doors/closed-05.jpg
+ .github.io/CyberAIAdvent2026/img/doors/door-05.jpg
 URL:https://aware-by-design.github.io/CyberAIAdvent2026/?day=5&mode=full
 TRANSP:TRANSPARENT
 BEGIN:VALARM
