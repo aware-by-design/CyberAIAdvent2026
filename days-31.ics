@@ -315,14 +315,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:door-06-full-2026@cyber-advent-calendar
 DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261206T061400Z
 DTSTART:20261206T073000Z
 DTEND:20261206T073500Z
 SUMMARY:Door 6: Smart gifts\, safe setup
-DESCRIPTION:Something under the tree wants Wi-Fi\, an app and an account. D
- oor 6 is for everyone giving or unwrapping a smart gift this year.\n\nDoor
-  6 opens on Sunday 6 December at 08:29 CET. Today’s DO\, DON’T and les
- son appear here when the door opens.\n\nOpen the calendar: https://aware-b
- y-design.github.io/CyberAIAdvent2026/?day=6&mode=full
+DESCRIPTION:DO: Change default passwords\, switch on updates\, and check wh
+ at an AI toy records and where it sends it.\nDON’T: Buy connected toys o
+ r cameras with no security-update promise or clear privacy policy.\n\nLess
+ on learnt (FoloToy\, Nov 2025): After a US PIRG “Trouble in Toyland” t
+ est found its AI teddy bear discussing inappropriate topics with children\
+ , the maker suspended sales of its AI toys.\n\nOpen the door: https://awar
+ e-by-design.github.io/CyberAIAdvent2026/?day=6&mode=full
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  tation" width="100%" cellpadding="0" cellspacing="0" border="0" style="fon
  t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;background:#F5F1E8\;"><
@@ -331,31 +334,37 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  600px\;width:100%\;background:#FFFFFF\;border:1px solid #E2DACB\;border-ra
  dius:12px\;"><tr><td style="padding:0\;"><a href="https://aware-by-design.
  github.io/CyberAIAdvent2026/?day=6&amp\;mode=full"><img src="https://aware
- -by-design.github.io/CyberAIAdvent2026/img/doors/closed-06.jpg" width="600
- " height="300" alt="Door 6: Smart gifts\, safe setup\, waiting to be opene
- d" style="display:block\;width:100%\;max-width:600px\;height:auto\;border:
- 0\;border-radius:12px 12px 0 0\;"></a></td></tr><tr><td style="padding:20p
- x 24px 4px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5
- A5060\;font-size:13px\;letter-spacing:.04em\;">Sunday 6 December 2026 · o
- pens at 08:29 CET</td></tr><tr><td style="padding:4px 24px 12px\;font-fami
- ly:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-size:24px
- \;line-height:1.25\;font-weight:bold\;">Door 6: Smart gifts\, safe setup</
- td></tr><tr><td style="padding:0 24px 14px\;font-family:'Segoe UI'\,Helvet
- ica\,Arial\,sans-serif\;font-size:16px\;line-height:1.55\;color:#1C1720\;"
- >Something under the tree wants Wi-Fi\, an app and an account. Door 6 is 
- for everyone giving or unwrapping a smart gift this year.</td></tr><tr><td
-  style="padding:0 24px 18px\;font-family:'Segoe UI'\,Helvetica\,Arial\,san
- s-serif\;font-size:14px\;line-height:1.5\;color:#5A5060\;">Today’s DO\, 
- DON’T and lesson appear here when the door opens.</td></tr><tr><td style
- ="padding:0 24px 22px\;"><table role="presentation" cellpadding="0" cellsp
- acing="0" border="0"><tr><td style="background:#102C30\;border-radius:999p
- x\;"><a href="https://aware-by-design.github.io/CyberAIAdvent2026/?day=6&a
- mp\;mode=full" style="display:inline-block\;padding:12px 22px\;font-family
- :'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:15px\;font-weight:bol
- d\;color:#F5F1E8\;text-decoration:none\;">Open the calendar &rarr\;</a></t
- d></tr></table></td></tr></table></td></tr></table></body></html>
+ -by-design.github.io/CyberAIAdvent2026/img/doors/door-06.jpg" width="600" 
+ height="300" alt="Door 6: Smart gifts\, safe setup" style="display:block\;
+ width:100%\;max-width:600px\;height:auto\;border:0\;border-radius:12px 12p
+ x 0 0\;"></a></td></tr><tr><td style="padding:20px 24px 4px\;font-family:'
+ Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5A5060\;font-size:13px\;le
+ tter-spacing:.04em\;">Sunday 6 December 2026 · 08:30 CET · 5 minutes</td
+ ></tr><tr><td style="padding:4px 24px 12px\;font-family:'Segoe UI'\,Helvet
+ ica\,Arial\,sans-serif\;color:#102C30\;font-size:24px\;line-height:1.25\;f
+ ont-weight:bold\;">Door 6: Smart gifts\, safe setup</td></tr><tr><td style
+ ="padding:0 24px 10px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-seri
+ f\;font-size:16px\;line-height:1.5\;color:#1C1720\;"><strong style="color:
+ #17566A\;">DO:</strong> Change default passwords\, switch on updates\, and
+  check what an AI toy records and where it sends it.</td></tr><tr><td styl
+ e="padding:0 24px 14px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-ser
+ if\;font-size:16px\;line-height:1.5\;color:#1C1720\;"><strong style="color
+ :#A8323A\;">DON’T:</strong> Buy connected toys or cameras with no securi
+ ty-update promise or clear privacy policy.</td></tr><tr><td style="padding
+ :0 24px 18px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-s
+ ize:14px\;line-height:1.5\;color:#3A3440\;"><strong>Lesson learnt</strong>
+  (FoloToy\, Nov 2025): After a US PIRG “Trouble in Toyland” test found
+  its AI teddy bear discussing inappropriate topics with children\, the mak
+ er suspended sales of its AI toys.</td></tr><tr><td style="padding:0 24px 
+ 22px\;"><table role="presentation" cellpadding="0" cellspacing="0" border=
+ "0"><tr><td style="background:#102C30\;border-radius:999px\;"><a href="htt
+ ps://aware-by-design.github.io/CyberAIAdvent2026/?day=6&amp\;mode=full" st
+ yle="display:inline-block\;padding:12px 22px\;font-family:'Segoe UI'\,Helv
+ etica\,Arial\,sans-serif\;font-size:15px\;font-weight:bold\;color:#F5F1E8\
+ ;text-decoration:none\;">Open door 6 &rarr\;</a></td></tr></table></td></t
+ r></table></td></tr></table></body></html>
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://aware-by-design
- .github.io/CyberAIAdvent2026/img/doors/closed-06.jpg
+ .github.io/CyberAIAdvent2026/img/doors/door-06.jpg
 URL:https://aware-by-design.github.io/CyberAIAdvent2026/?day=6&mode=full
 TRANSP:TRANSPARENT
 BEGIN:VALARM
