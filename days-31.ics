@@ -376,14 +376,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:door-07-full-2026@cyber-advent-calendar
 DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261207T061400Z
 DTSTART:20261207T073000Z
 DTEND:20261207T073500Z
 SUMMARY:Door 7: Call back before you pay
-DESCRIPTION:A familiar face\, an urgent request\, a payment before the offi
- ce party. Door 7 is for everyone who can move money.\n\nDoor 7 opens on Mo
- nday 7 December at 08:29 CET. Today’s DO\, DON’T and lesson appear her
- e when the door opens.\n\nOpen the calendar: https://aware-by-design.githu
- b.io/CyberAIAdvent2026/?day=7&mode=full
+DESCRIPTION:DO: Verify urgent payments and bank-detail changes by calling a
+  number you already trust.\nDON’T: Move money on the strength of a video
+  call - faces and voices can be faked in real time.\n\nLesson learnt (Arup
+ \, 2024): An employee joined a video call with deepfaked senior colleagues
+  and made transfers totalling about US$25 million.\n\nOpen the door: https
+ ://aware-by-design.github.io/CyberAIAdvent2026/?day=7&mode=full
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  tation" width="100%" cellpadding="0" cellspacing="0" border="0" style="fon
  t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;background:#F5F1E8\;"><
@@ -392,31 +394,36 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  600px\;width:100%\;background:#FFFFFF\;border:1px solid #E2DACB\;border-ra
  dius:12px\;"><tr><td style="padding:0\;"><a href="https://aware-by-design.
  github.io/CyberAIAdvent2026/?day=7&amp\;mode=full"><img src="https://aware
- -by-design.github.io/CyberAIAdvent2026/img/doors/closed-07.jpg" width="600
- " height="300" alt="Door 7: Call back before you pay\, waiting to be opene
- d" style="display:block\;width:100%\;max-width:600px\;height:auto\;border:
- 0\;border-radius:12px 12px 0 0\;"></a></td></tr><tr><td style="padding:20p
- x 24px 4px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5
- A5060\;font-size:13px\;letter-spacing:.04em\;">Monday 7 December 2026 · o
- pens at 08:29 CET</td></tr><tr><td style="padding:4px 24px 12px\;font-fami
- ly:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-size:24px
- \;line-height:1.25\;font-weight:bold\;">Door 7: Call back before you pay</
- td></tr><tr><td style="padding:0 24px 14px\;font-family:'Segoe UI'\,Helvet
- ica\,Arial\,sans-serif\;font-size:16px\;line-height:1.55\;color:#1C1720\;"
- >A familiar face\, an urgent request\, a payment before the office party. 
- Door 7 is for everyone who can move money.</td></tr><tr><td style="paddin
- g:0 24px 18px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-
- size:14px\;line-height:1.5\;color:#5A5060\;">Today’s DO\, DON’T and le
- sson appear here when the door opens.</td></tr><tr><td style="padding:0 24
- px 22px\;"><table role="presentation" cellpadding="0" cellspacing="0" bord
- er="0"><tr><td style="background:#102C30\;border-radius:999px\;"><a href="
- https://aware-by-design.github.io/CyberAIAdvent2026/?day=7&amp\;mode=full"
-  style="display:inline-block\;padding:12px 22px\;font-family:'Segoe UI'\,H
- elvetica\,Arial\,sans-serif\;font-size:15px\;font-weight:bold\;color:#F5F1
- E8\;text-decoration:none\;">Open the calendar &rarr\;</a></td></tr></table
+ -by-design.github.io/CyberAIAdvent2026/img/doors/door-07.jpg" width="600" 
+ height="300" alt="Door 7: Call back before you pay" style="display:block\;
+ width:100%\;max-width:600px\;height:auto\;border:0\;border-radius:12px 12p
+ x 0 0\;"></a></td></tr><tr><td style="padding:20px 24px 4px\;font-family:'
+ Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5A5060\;font-size:13px\;le
+ tter-spacing:.04em\;">Monday 7 December 2026 · 08:30 CET · 5 minutes</td
+ ></tr><tr><td style="padding:4px 24px 12px\;font-family:'Segoe UI'\,Helvet
+ ica\,Arial\,sans-serif\;color:#102C30\;font-size:24px\;line-height:1.25\;f
+ ont-weight:bold\;">Door 7: Call back before you pay</td></tr><tr><td style
+ ="padding:0 24px 10px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-seri
+ f\;font-size:16px\;line-height:1.5\;color:#1C1720\;"><strong style="color:
+ #17566A\;">DO:</strong> Verify urgent payments and bank-detail changes by 
+ calling a number you already trust.</td></tr><tr><td style="padding:0 24px
+  14px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:16p
+ x\;line-height:1.5\;color:#1C1720\;"><strong style="color:#A8323A\;">DON
+ ’T:</strong> Move money on the strength of a video call - faces and voic
+ es can be faked in real time.</td></tr><tr><td style="padding:0 24px 18px\
+ ;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:14px\;lin
+ e-height:1.5\;color:#3A3440\;"><strong>Lesson learnt</strong> (Arup\, 2024
+ ): An employee joined a video call with deepfaked senior colleagues and ma
+ de transfers totalling about US$25 million.</td></tr><tr><td style="paddin
+ g:0 24px 22px\;"><table role="presentation" cellpadding="0" cellspacing="0
+ " border="0"><tr><td style="background:#102C30\;border-radius:999px\;"><a 
+ href="https://aware-by-design.github.io/CyberAIAdvent2026/?day=7&amp\;mode
+ =full" style="display:inline-block\;padding:12px 22px\;font-family:'Segoe 
+ UI'\,Helvetica\,Arial\,sans-serif\;font-size:15px\;font-weight:bold\;color
+ :#F5F1E8\;text-decoration:none\;">Open door 7 &rarr\;</a></td></tr></table
  ></td></tr></table></td></tr></table></body></html>
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://aware-by-design
- .github.io/CyberAIAdvent2026/img/doors/closed-07.jpg
+ .github.io/CyberAIAdvent2026/img/doors/door-07.jpg
 URL:https://aware-by-design.github.io/CyberAIAdvent2026/?day=7&mode=full
 TRANSP:TRANSPARENT
 BEGIN:VALARM
