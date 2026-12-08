@@ -436,14 +436,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:door-08-advent-2026@cyber-advent-calendar
 DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261208T061400Z
 DTSTART:20261208T073000Z
 DTEND:20261208T073500Z
 SUMMARY:Door 8: Risk lives in the boardroom
-DESCRIPTION:Even the North Pole needs a board that knows its risks. Door 8 
- is for leaders planning the year ahead.\n\nDoor 8 opens on Tuesday 8 Decem
- ber at 08:29 CET. Today’s DO\, DON’T and lesson appear here when the d
- oor opens.\n\nOpen the calendar: https://aware-by-design.github.io/CyberAI
- Advent2026/?day=8&mode=advent
+DESCRIPTION:DO: Name an accountable owner for cyber and AI risk\, and rehea
+ rse a crisis with the board every year.\nDON’T: File security under IT
+ ’s budget - NIS2 makes management bodies approve and oversee risk measur
+ es.\n\nLesson learnt (Jaguar Land Rover\, Sep 2025): A cyber attack halted
+  production for about five weeks. The Cyber Monitoring Centre estimated th
+ e cost to the UK economy at £1.9 billion.\n\nOpen the door: https://aware
+ -by-design.github.io/CyberAIAdvent2026/?day=8&mode=advent
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  tation" width="100%" cellpadding="0" cellspacing="0" border="0" style="fon
  t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;background:#F5F1E8\;"><
@@ -452,31 +455,37 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  600px\;width:100%\;background:#FFFFFF\;border:1px solid #E2DACB\;border-ra
  dius:12px\;"><tr><td style="padding:0\;"><a href="https://aware-by-design.
  github.io/CyberAIAdvent2026/?day=8&amp\;mode=advent"><img src="https://awa
- re-by-design.github.io/CyberAIAdvent2026/img/doors/closed-08.jpg" width="6
- 00" height="300" alt="Door 8: Risk lives in the boardroom\, waiting to be 
- opened" style="display:block\;width:100%\;max-width:600px\;height:auto\;bo
- rder:0\;border-radius:12px 12px 0 0\;"></a></td></tr><tr><td style="paddin
- g:20px 24px 4px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;col
- or:#5A5060\;font-size:13px\;letter-spacing:.04em\;">Tuesday 8 December 202
- 6 · opens at 08:29 CET</td></tr><tr><td style="padding:4px 24px 12px\;fon
- t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-siz
- e:24px\;line-height:1.25\;font-weight:bold\;">Door 8: Risk lives in the bo
- ardroom</td></tr><tr><td style="padding:0 24px 14px\;font-family:'Segoe UI
- '\,Helvetica\,Arial\,sans-serif\;font-size:16px\;line-height:1.55\;color:#
- 1C1720\;">Even the North Pole needs a board that knows its risks. Door 8 
- is for leaders planning the year ahead.</td></tr><tr><td style="padding:0 
- 24px 18px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size
- :14px\;line-height:1.5\;color:#5A5060\;">Today’s DO\, DON’T and lesson
-  appear here when the door opens.</td></tr><tr><td style="padding:0 24px 2
- 2px\;"><table role="presentation" cellpadding="0" cellspacing="0" border="
- 0"><tr><td style="background:#102C30\;border-radius:999px\;"><a href="http
- s://aware-by-design.github.io/CyberAIAdvent2026/?day=8&amp\;mode=advent" s
- tyle="display:inline-block\;padding:12px 22px\;font-family:'Segoe UI'\,Hel
- vetica\,Arial\,sans-serif\;font-size:15px\;font-weight:bold\;color:#F5F1E8
- \;text-decoration:none\;">Open the calendar &rarr\;</a></td></tr></table><
- /td></tr></table></td></tr></table></body></html>
+ re-by-design.github.io/CyberAIAdvent2026/img/doors/door-08.jpg" width="600
+ " height="300" alt="Door 8: Risk lives in the boardroom" style="display:bl
+ ock\;width:100%\;max-width:600px\;height:auto\;border:0\;border-radius:12p
+ x 12px 0 0\;"></a></td></tr><tr><td style="padding:20px 24px 4px\;font-fam
+ ily:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5A5060\;font-size:13p
+ x\;letter-spacing:.04em\;">Tuesday 8 December 2026 · 08:30 CET · 5 minut
+ es</td></tr><tr><td style="padding:4px 24px 12px\;font-family:'Segoe UI'\,
+ Helvetica\,Arial\,sans-serif\;color:#102C30\;font-size:24px\;line-height:1
+ .25\;font-weight:bold\;">Door 8: Risk lives in the boardroom</td></tr><tr>
+ <td style="padding:0 24px 10px\;font-family:'Segoe UI'\,Helvetica\,Arial\,
+ sans-serif\;font-size:16px\;line-height:1.5\;color:#1C1720\;"><strong styl
+ e="color:#17566A\;">DO:</strong> Name an accountable owner for cyber and A
+ I risk\, and rehearse a crisis with the board every year.</td></tr><tr><td
+  style="padding:0 24px 14px\;font-family:'Segoe UI'\,Helvetica\,Arial\,san
+ s-serif\;font-size:16px\;line-height:1.5\;color:#1C1720\;"><strong style="
+ color:#A8323A\;">DON’T:</strong> File security under IT’s budget - NIS
+ 2 makes management bodies approve and oversee risk measures.</td></tr><tr>
+ <td style="padding:0 24px 18px\;font-family:'Segoe UI'\,Helvetica\,Arial\,
+ sans-serif\;font-size:14px\;line-height:1.5\;color:#3A3440\;"><strong>Less
+ on learnt</strong> (Jaguar Land Rover\, Sep 2025): A cyber attack halted p
+ roduction for about five weeks. The Cyber Monitoring Centre estimated the 
+ cost to the UK economy at £1.9 billion.</td></tr><tr><td style="padding:0
+  24px 22px\;"><table role="presentation" cellpadding="0" cellspacing="0" b
+ order="0"><tr><td style="background:#102C30\;border-radius:999px\;"><a hre
+ f="https://aware-by-design.github.io/CyberAIAdvent2026/?day=8&amp\;mode=ad
+ vent" style="display:inline-block\;padding:12px 22px\;font-family:'Segoe U
+ I'\,Helvetica\,Arial\,sans-serif\;font-size:15px\;font-weight:bold\;color:
+ #F5F1E8\;text-decoration:none\;">Open door 8 &rarr\;</a></td></tr></table>
+ </td></tr></table></td></tr></table></body></html>
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://aware-by-design
- .github.io/CyberAIAdvent2026/img/doors/closed-08.jpg
+ .github.io/CyberAIAdvent2026/img/doors/door-08.jpg
 URL:https://aware-by-design.github.io/CyberAIAdvent2026/?day=8&mode=advent
 TRANSP:TRANSPARENT
 BEGIN:VALARM
