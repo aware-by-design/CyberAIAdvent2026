@@ -557,14 +557,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:door-10-full-2026@cyber-advent-calendar
 DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261210T061400Z
 DTSTART:20261210T073000Z
 DTEND:20261210T073500Z
 SUMMARY:Door 10: Every input is a stranger
-DESCRIPTION:Not every letter to Santa was written by a child. Door 10 is fo
- r builders whose AI reads emails\, files and web pages.\n\nDoor 10 opens o
- n Thursday 10 December at 08:29 CET. Today’s DO\, DON’T and lesson app
- ear here when the door opens.\n\nOpen the calendar: https://aware-by-desig
- n.github.io/CyberAIAdvent2026/?day=10&mode=full
+DESCRIPTION:DO: Treat web pages\, files and emails a model reads as untrust
+ ed\, and limit what they can trigger.\nDON’T: Rely on the system prompt 
+ as a security boundary - assume it leaks and can be overridden.\n\nLesson 
+ learnt (EchoLeak\, Jun 2025): Researchers showed a crafted email could mak
+ e Microsoft 365 Copilot leak data with zero clicks (CVE-2025-32711). Micro
+ soft fixed it server-side.\n\nOpen the door: https://aware-by-design.githu
+ b.io/CyberAIAdvent2026/?day=10&mode=full
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  tation" width="100%" cellpadding="0" cellspacing="0" border="0" style="fon
  t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;background:#F5F1E8\;"><
@@ -573,31 +576,37 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  600px\;width:100%\;background:#FFFFFF\;border:1px solid #E2DACB\;border-ra
  dius:12px\;"><tr><td style="padding:0\;"><a href="https://aware-by-design.
  github.io/CyberAIAdvent2026/?day=10&amp\;mode=full"><img src="https://awar
- e-by-design.github.io/CyberAIAdvent2026/img/doors/closed-10.jpg" width="60
- 0" height="300" alt="Door 10: Every input is a stranger\, waiting to be op
- ened" style="display:block\;width:100%\;max-width:600px\;height:auto\;bord
- er:0\;border-radius:12px 12px 0 0\;"></a></td></tr><tr><td style="padding:
- 20px 24px 4px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color
- :#5A5060\;font-size:13px\;letter-spacing:.04em\;">Thursday 10 December 202
- 6 · opens at 08:29 CET</td></tr><tr><td style="padding:4px 24px 12px\;fon
- t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-siz
- e:24px\;line-height:1.25\;font-weight:bold\;">Door 10: Every input is a st
- ranger</td></tr><tr><td style="padding:0 24px 14px\;font-family:'Segoe UI'
- \,Helvetica\,Arial\,sans-serif\;font-size:16px\;line-height:1.55\;color:#1
- C1720\;">Not every letter to Santa was written by a child. Door 10 is for
-  builders whose AI reads emails\, files and web pages.</td></tr><tr><td st
- yle="padding:0 24px 18px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-s
- erif\;font-size:14px\;line-height:1.5\;color:#5A5060\;">Today’s DO\, DON
- ’T and lesson appear here when the door opens.</td></tr><tr><td style="p
- adding:0 24px 22px\;"><table role="presentation" cellpadding="0" cellspaci
- ng="0" border="0"><tr><td style="background:#102C30\;border-radius:999px\;
- "><a href="https://aware-by-design.github.io/CyberAIAdvent2026/?day=10&amp
- \;mode=full" style="display:inline-block\;padding:12px 22px\;font-family:'
- Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:15px\;font-weight:bold\
- ;color:#F5F1E8\;text-decoration:none\;">Open the calendar &rarr\;</a></td>
- </tr></table></td></tr></table></td></tr></table></body></html>
+ e-by-design.github.io/CyberAIAdvent2026/img/doors/door-10.jpg" width="600"
+  height="300" alt="Door 10: Every input is a stranger" style="display:bloc
+ k\;width:100%\;max-width:600px\;height:auto\;border:0\;border-radius:12px 
+ 12px 0 0\;"></a></td></tr><tr><td style="padding:20px 24px 4px\;font-famil
+ y:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5A5060\;font-size:13px\
+ ;letter-spacing:.04em\;">Thursday 10 December 2026 · 08:30 CET · 5 minut
+ es</td></tr><tr><td style="padding:4px 24px 12px\;font-family:'Segoe UI'\,
+ Helvetica\,Arial\,sans-serif\;color:#102C30\;font-size:24px\;line-height:1
+ .25\;font-weight:bold\;">Door 10: Every input is a stranger</td></tr><tr><
+ td style="padding:0 24px 10px\;font-family:'Segoe UI'\,Helvetica\,Arial\,s
+ ans-serif\;font-size:16px\;line-height:1.5\;color:#1C1720\;"><strong style
+ ="color:#17566A\;">DO:</strong> Treat web pages\, files and emails a model
+  reads as untrusted\, and limit what they can trigger.</td></tr><tr><td st
+ yle="padding:0 24px 14px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-s
+ erif\;font-size:16px\;line-height:1.5\;color:#1C1720\;"><strong style="col
+ or:#A8323A\;">DON’T:</strong> Rely on the system prompt as a security bo
+ undary - assume it leaks and can be overridden.</td></tr><tr><td style="pa
+ dding:0 24px 18px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;f
+ ont-size:14px\;line-height:1.5\;color:#3A3440\;"><strong>Lesson learnt</st
+ rong> (EchoLeak\, Jun 2025): Researchers showed a crafted email could make
+  Microsoft 365 Copilot leak data with zero clicks (CVE-2025-32711). Micros
+ oft fixed it server-side.</td></tr><tr><td style="padding:0 24px 22px\;"><
+ table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><
+ td style="background:#102C30\;border-radius:999px\;"><a href="https://awar
+ e-by-design.github.io/CyberAIAdvent2026/?day=10&amp\;mode=full" style="dis
+ play:inline-block\;padding:12px 22px\;font-family:'Segoe UI'\,Helvetica\,A
+ rial\,sans-serif\;font-size:15px\;font-weight:bold\;color:#F5F1E8\;text-de
+ coration:none\;">Open door 10 &rarr\;</a></td></tr></table></td></tr></tab
+ le></td></tr></table></body></html>
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://aware-by-design
- .github.io/CyberAIAdvent2026/img/doors/closed-10.jpg
+ .github.io/CyberAIAdvent2026/img/doors/door-10.jpg
 URL:https://aware-by-design.github.io/CyberAIAdvent2026/?day=10&mode=full
 TRANSP:TRANSPARENT
 BEGIN:VALARM
