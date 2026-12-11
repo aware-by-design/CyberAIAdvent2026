@@ -618,14 +618,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:door-11-full-2026@cyber-advent-calendar
 DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261211T061400Z
 DTSTART:20261211T073000Z
 DTEND:20261211T073500Z
 SUMMARY:Door 11: Hire the human\, not the deepfake
-DESCRIPTION:New elves join the workshop every December. Are they who they s
- ay they are? Door 11 is for anyone hiring remotely.\n\nDoor 11 opens on Fr
- iday 11 December at 08:29 CET. Today’s DO\, DON’T and lesson appear he
- re when the door opens.\n\nOpen the calendar: https://aware-by-design.gith
- ub.io/CyberAIAdvent2026/?day=11&mode=full
+DESCRIPTION:DO: Verify remote candidates with live on-camera checks\, ID ve
+ rification and references you call yourself.\nDON’T: Skip checks because
+  the interview went well - fake IT-worker schemes target remote roles.\n\n
+ Lesson learnt (KnowBe4\, Jul 2024): The security firm hired a remote engin
+ eer who was a North Korean operative using a stolen identity and an AI-enh
+ anced photo. Its monitoring flagged malware on his new laptop.\n\nOpen the
+  door: https://aware-by-design.github.io/CyberAIAdvent2026/?day=11&mode=fu
+ ll
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  tation" width="100%" cellpadding="0" cellspacing="0" border="0" style="fon
  t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;background:#F5F1E8\;"><
@@ -634,31 +638,38 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  600px\;width:100%\;background:#FFFFFF\;border:1px solid #E2DACB\;border-ra
  dius:12px\;"><tr><td style="padding:0\;"><a href="https://aware-by-design.
  github.io/CyberAIAdvent2026/?day=11&amp\;mode=full"><img src="https://awar
- e-by-design.github.io/CyberAIAdvent2026/img/doors/closed-11.jpg" width="60
- 0" height="300" alt="Door 11: Hire the human\, not the deepfake\, waiting 
- to be opened" style="display:block\;width:100%\;max-width:600px\;height:au
- to\;border:0\;border-radius:12px 12px 0 0\;"></a></td></tr><tr><td style="
- padding:20px 24px 4px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-seri
- f\;color:#5A5060\;font-size:13px\;letter-spacing:.04em\;">Friday 11 Decemb
- er 2026 · opens at 08:29 CET</td></tr><tr><td style="padding:4px 24px 12p
- x\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#102C30\;fo
- nt-size:24px\;line-height:1.25\;font-weight:bold\;">Door 11: Hire the huma
- n\, not the deepfake</td></tr><tr><td style="padding:0 24px 14px\;font-fam
- ily:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:16px\;line-height:
- 1.55\;color:#1C1720\;">New elves join the workshop every December. Are the
- y who they say they are? Door 11 is for anyone hiring remotely.</td></tr>
- <tr><td style="padding:0 24px 18px\;font-family:'Segoe UI'\,Helvetica\,Ari
- al\,sans-serif\;font-size:14px\;line-height:1.5\;color:#5A5060\;">Today’
- s DO\, DON’T and lesson appear here when the door opens.</td></tr><tr><t
- d style="padding:0 24px 22px\;"><table role="presentation" cellpadding="0"
-  cellspacing="0" border="0"><tr><td style="background:#102C30\;border-radi
- us:999px\;"><a href="https://aware-by-design.github.io/CyberAIAdvent2026/?
- day=11&amp\;mode=full" style="display:inline-block\;padding:12px 22px\;fon
- t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:15px\;font-we
- ight:bold\;color:#F5F1E8\;text-decoration:none\;">Open the calendar &rarr\
- ;</a></td></tr></table></td></tr></table></td></tr></table></body></html>
+ e-by-design.github.io/CyberAIAdvent2026/img/doors/door-11.jpg" width="600"
+  height="300" alt="Door 11: Hire the human\, not the deepfake" style="disp
+ lay:block\;width:100%\;max-width:600px\;height:auto\;border:0\;border-radi
+ us:12px 12px 0 0\;"></a></td></tr><tr><td style="padding:20px 24px 4px\;fo
+ nt-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5A5060\;font-si
+ ze:13px\;letter-spacing:.04em\;">Friday 11 December 2026 · 08:30 CET · 5
+  minutes</td></tr><tr><td style="padding:4px 24px 12px\;font-family:'Segoe
+  UI'\,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-size:24px\;line-he
+ ight:1.25\;font-weight:bold\;">Door 11: Hire the human\, not the deepfake<
+ /td></tr><tr><td style="padding:0 24px 10px\;font-family:'Segoe UI'\,Helve
+ tica\,Arial\,sans-serif\;font-size:16px\;line-height:1.5\;color:#1C1720\;"
+ ><strong style="color:#17566A\;">DO:</strong> Verify remote candidates wit
+ h live on-camera checks\, ID verification and references you call yourself
+ .</td></tr><tr><td style="padding:0 24px 14px\;font-family:'Segoe UI'\,Hel
+ vetica\,Arial\,sans-serif\;font-size:16px\;line-height:1.5\;color:#1C1720\
+ ;"><strong style="color:#A8323A\;">DON’T:</strong> Skip checks because t
+ he interview went well - fake IT-worker schemes target remote roles.</td><
+ /tr><tr><td style="padding:0 24px 18px\;font-family:'Segoe UI'\,Helvetica\
+ ,Arial\,sans-serif\;font-size:14px\;line-height:1.5\;color:#3A3440\;"><str
+ ong>Lesson learnt</strong> (KnowBe4\, Jul 2024): The security firm hired a
+  remote engineer who was a North Korean operative using a stolen identity 
+ and an AI-enhanced photo. Its monitoring flagged malware on his new laptop
+ .</td></tr><tr><td style="padding:0 24px 22px\;"><table role="presentation
+ " cellpadding="0" cellspacing="0" border="0"><tr><td style="background:#10
+ 2C30\;border-radius:999px\;"><a href="https://aware-by-design.github.io/Cy
+ berAIAdvent2026/?day=11&amp\;mode=full" style="display:inline-block\;paddi
+ ng:12px 22px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-s
+ ize:15px\;font-weight:bold\;color:#F5F1E8\;text-decoration:none\;">Open do
+ or 11 &rarr\;</a></td></tr></table></td></tr></table></td></tr></table></b
+ ody></html>
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://aware-by-design
- .github.io/CyberAIAdvent2026/img/doors/closed-11.jpg
+ .github.io/CyberAIAdvent2026/img/doors/door-11.jpg
 URL:https://aware-by-design.github.io/CyberAIAdvent2026/?day=11&mode=full
 TRANSP:TRANSPARENT
 BEGIN:VALARM
