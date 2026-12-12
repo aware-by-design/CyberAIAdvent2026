@@ -6,14 +6,17 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:door-12-single-2026@cyber-advent-calendar
 DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261212T061400Z
 DTSTART:20261212T073000Z
 DTEND:20261212T073500Z
 SUMMARY:Door 12: Fact-check the machine
-DESCRIPTION:Santa checks his list twice. Does your AI? Door 12 is for anyon
- e who publishes\, signs or decides with an AI answer in hand.\n\nDoor 12 o
- pens on Saturday 12 December at 08:29 CET. Today’s DO\, DON’T and less
- on appear here when the door opens.\n\nOpen the calendar: https://aware-by
- -design.github.io/CyberAIAdvent2026/?day=12
+DESCRIPTION:DO: Check AI answers against a primary source before you publis
+ h\, sign or decide.\nDON’T: Cite sources you haven’t opened - AI can i
+ nvent quotes\, cases and references.\n\nLesson learnt (Deloitte Australia\
+ , Oct 2025): Deloitte agreed to partially refund the Australian government
+  for an A$440\,000 report that contained AI-generated errors\, including r
+ eferences that did not exist.\n\nOpen the door: https://aware-by-design.gi
+ thub.io/CyberAIAdvent2026/?day=12
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  tation" width="100%" cellpadding="0" cellspacing="0" border="0" style="fon
  t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;background:#F5F1E8\;"><
@@ -22,31 +25,37 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  600px\;width:100%\;background:#FFFFFF\;border:1px solid #E2DACB\;border-ra
  dius:12px\;"><tr><td style="padding:0\;"><a href="https://aware-by-design.
  github.io/CyberAIAdvent2026/?day=12"><img src="https://aware-by-design.git
- hub.io/CyberAIAdvent2026/img/doors/closed-12.jpg" width="600" height="300"
-  alt="Door 12: Fact-check the machine\, waiting to be opened" style="displ
- ay:block\;width:100%\;max-width:600px\;height:auto\;border:0\;border-radiu
- s:12px 12px 0 0\;"></a></td></tr><tr><td style="padding:20px 24px 4px\;fon
- t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5A5060\;font-siz
- e:13px\;letter-spacing:.04em\;">Saturday 12 December 2026 · opens at 08:2
- 9 CET</td></tr><tr><td style="padding:4px 24px 12px\;font-family:'Segoe UI
- '\,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-size:24px\;line-heigh
- t:1.25\;font-weight:bold\;">Door 12: Fact-check the machine</td></tr><tr><
- td style="padding:0 24px 14px\;font-family:'Segoe UI'\,Helvetica\,Arial\,s
- ans-serif\;font-size:16px\;line-height:1.55\;color:#1C1720\;">Santa checks
-  his list twice. Does your AI? Door 12 is for anyone who publishes\, sign
- s or decides with an AI answer in hand.</td></tr><tr><td style="padding:0 
- 24px 18px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size
- :14px\;line-height:1.5\;color:#5A5060\;">Today’s DO\, DON’T and lesson
-  appear here when the door opens.</td></tr><tr><td style="padding:0 24px 2
- 2px\;"><table role="presentation" cellpadding="0" cellspacing="0" border="
- 0"><tr><td style="background:#102C30\;border-radius:999px\;"><a href="http
- s://aware-by-design.github.io/CyberAIAdvent2026/?day=12" style="display:in
- line-block\;padding:12px 22px\;font-family:'Segoe UI'\,Helvetica\,Arial\,s
- ans-serif\;font-size:15px\;font-weight:bold\;color:#F5F1E8\;text-decoratio
- n:none\;">Open the calendar &rarr\;</a></td></tr></table></td></tr></table
- ></td></tr></table></body></html>
+ hub.io/CyberAIAdvent2026/img/doors/door-12.jpg" width="600" height="300" a
+ lt="Door 12: Fact-check the machine" style="display:block\;width:100%\;max
+ -width:600px\;height:auto\;border:0\;border-radius:12px 12px 0 0\;"></a></
+ td></tr><tr><td style="padding:20px 24px 4px\;font-family:'Segoe UI'\,Helv
+ etica\,Arial\,sans-serif\;color:#5A5060\;font-size:13px\;letter-spacing:.0
+ 4em\;">Saturday 12 December 2026 · 08:30 CET · 5 minutes</td></tr><tr><t
+ d style="padding:4px 24px 12px\;font-family:'Segoe UI'\,Helvetica\,Arial\,
+ sans-serif\;color:#102C30\;font-size:24px\;line-height:1.25\;font-weight:b
+ old\;">Door 12: Fact-check the machine</td></tr><tr><td style="padding:0 2
+ 4px 10px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:
+ 16px\;line-height:1.5\;color:#1C1720\;"><strong style="color:#17566A\;">DO
+ :</strong> Check AI answers against a primary source before you publish\, 
+ sign or decide.</td></tr><tr><td style="padding:0 24px 14px\;font-family:'
+ Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:16px\;line-height:1.5\;
+ color:#1C1720\;"><strong style="color:#A8323A\;">DON’T:</strong> Cite so
+ urces you haven’t opened - AI can invent quotes\, cases and references.<
+ /td></tr><tr><td style="padding:0 24px 18px\;font-family:'Segoe UI'\,Helve
+ tica\,Arial\,sans-serif\;font-size:14px\;line-height:1.5\;color:#3A3440\;"
+ ><strong>Lesson learnt</strong> (Deloitte Australia\, Oct 2025): Deloitte 
+ agreed to partially refund the Australian government for an A$440\,000 rep
+ ort that contained AI-generated errors\, including references that did not
+  exist.</td></tr><tr><td style="padding:0 24px 22px\;"><table role="presen
+ tation" cellpadding="0" cellspacing="0" border="0"><tr><td style="backgrou
+ nd:#102C30\;border-radius:999px\;"><a href="https://aware-by-design.github
+ .io/CyberAIAdvent2026/?day=12" style="display:inline-block\;padding:12px 2
+ 2px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:15px\
+ ;font-weight:bold\;color:#F5F1E8\;text-decoration:none\;">Open door 12 &ra
+ rr\;</a></td></tr></table></td></tr></table></td></tr></table></body></htm
+ l>
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://aware-by-design
- .github.io/CyberAIAdvent2026/img/doors/closed-12.jpg
+ .github.io/CyberAIAdvent2026/img/doors/door-12.jpg
 URL:https://aware-by-design.github.io/CyberAIAdvent2026/?day=12
 TRANSP:TRANSPARENT
 BEGIN:VALARM
