@@ -742,14 +742,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:door-13-full-2026@cyber-advent-calendar
 DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261213T061400Z
 DTSTART:20261213T073000Z
 DTEND:20261213T073500Z
 SUMMARY:Door 13: Gift cards are for gifts
-DESCRIPTION:Gift cards make great stocking fillers. Door 13 is about the ca
- lls and messages that want them for something else.\n\nDoor 13 opens on Su
- nday 13 December at 08:29 CET. Today’s DO\, DON’T and lesson appear he
- re when the door opens.\n\nOpen the calendar: https://aware-by-design.gith
- ub.io/CyberAIAdvent2026/?day=13&mode=full
+DESCRIPTION:DO: Pause and tell someone when a “tax office”\, “tech su
+ pport” or “boss” demands urgent payment.\nDON’T: Pay anyone in gif
+ t cards or crypto on request - the demand itself is the scam.\n\nLesson le
+ arnt (FBI Internet Crime Report\, Apr 2025): Americans reported losing US$
+ 9.3 billion to cryptocurrency-related fraud in 2024\, up 66% on the year b
+ efore.\n\nOpen the door: https://aware-by-design.github.io/CyberAIAdvent20
+ 26/?day=13&mode=full
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  tation" width="100%" cellpadding="0" cellspacing="0" border="0" style="fon
  t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;background:#F5F1E8\;"><
@@ -758,31 +761,37 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  600px\;width:100%\;background:#FFFFFF\;border:1px solid #E2DACB\;border-ra
  dius:12px\;"><tr><td style="padding:0\;"><a href="https://aware-by-design.
  github.io/CyberAIAdvent2026/?day=13&amp\;mode=full"><img src="https://awar
- e-by-design.github.io/CyberAIAdvent2026/img/doors/closed-13.jpg" width="60
- 0" height="300" alt="Door 13: Gift cards are for gifts\, waiting to be ope
- ned" style="display:block\;width:100%\;max-width:600px\;height:auto\;borde
- r:0\;border-radius:12px 12px 0 0\;"></a></td></tr><tr><td style="padding:2
- 0px 24px 4px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:
- #5A5060\;font-size:13px\;letter-spacing:.04em\;">Sunday 13 December 2026 
- · opens at 08:29 CET</td></tr><tr><td style="padding:4px 24px 12px\;font-
- family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-size:
- 24px\;line-height:1.25\;font-weight:bold\;">Door 13: Gift cards are for gi
- fts</td></tr><tr><td style="padding:0 24px 14px\;font-family:'Segoe UI'\,H
- elvetica\,Arial\,sans-serif\;font-size:16px\;line-height:1.55\;color:#1C17
- 20\;">Gift cards make great stocking fillers. Door 13 is about the calls 
- and messages that want them for something else.</td></tr><tr><td style="pa
- dding:0 24px 18px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;f
- ont-size:14px\;line-height:1.5\;color:#5A5060\;">Today’s DO\, DON’T an
- d lesson appear here when the door opens.</td></tr><tr><td style="padding:
- 0 24px 22px\;"><table role="presentation" cellpadding="0" cellspacing="0" 
- border="0"><tr><td style="background:#102C30\;border-radius:999px\;"><a hr
- ef="https://aware-by-design.github.io/CyberAIAdvent2026/?day=13&amp\;mode=
- full" style="display:inline-block\;padding:12px 22px\;font-family:'Segoe U
- I'\,Helvetica\,Arial\,sans-serif\;font-size:15px\;font-weight:bold\;color:
- #F5F1E8\;text-decoration:none\;">Open the calendar &rarr\;</a></td></tr></
- table></td></tr></table></td></tr></table></body></html>
+ e-by-design.github.io/CyberAIAdvent2026/img/doors/door-13.jpg" width="600"
+  height="300" alt="Door 13: Gift cards are for gifts" style="display:block
+ \;width:100%\;max-width:600px\;height:auto\;border:0\;border-radius:12px 1
+ 2px 0 0\;"></a></td></tr><tr><td style="padding:20px 24px 4px\;font-family
+ :'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5A5060\;font-size:13px\;
+ letter-spacing:.04em\;">Sunday 13 December 2026 · 08:30 CET · 5 minutes<
+ /td></tr><tr><td style="padding:4px 24px 12px\;font-family:'Segoe UI'\,Hel
+ vetica\,Arial\,sans-serif\;color:#102C30\;font-size:24px\;line-height:1.25
+ \;font-weight:bold\;">Door 13: Gift cards are for gifts</td></tr><tr><td s
+ tyle="padding:0 24px 10px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-
+ serif\;font-size:16px\;line-height:1.5\;color:#1C1720\;"><strong style="co
+ lor:#17566A\;">DO:</strong> Pause and tell someone when a “tax office”
+ \, “tech support” or “boss” demands urgent payment.</td></tr><tr><
+ td style="padding:0 24px 14px\;font-family:'Segoe UI'\,Helvetica\,Arial\,s
+ ans-serif\;font-size:16px\;line-height:1.5\;color:#1C1720\;"><strong style
+ ="color:#A8323A\;">DON’T:</strong> Pay anyone in gift cards or crypto on
+  request - the demand itself is the scam.</td></tr><tr><td style="padding:
+ 0 24px 18px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-si
+ ze:14px\;line-height:1.5\;color:#3A3440\;"><strong>Lesson learnt</strong> 
+ (FBI Internet Crime Report\, Apr 2025): Americans reported losing US$9.3 b
+ illion to cryptocurrency-related fraud in 2024\, up 66% on the year before
+ .</td></tr><tr><td style="padding:0 24px 22px\;"><table role="presentation
+ " cellpadding="0" cellspacing="0" border="0"><tr><td style="background:#10
+ 2C30\;border-radius:999px\;"><a href="https://aware-by-design.github.io/Cy
+ berAIAdvent2026/?day=13&amp\;mode=full" style="display:inline-block\;paddi
+ ng:12px 22px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-s
+ ize:15px\;font-weight:bold\;color:#F5F1E8\;text-decoration:none\;">Open do
+ or 13 &rarr\;</a></td></tr></table></td></tr></table></td></tr></table></b
+ ody></html>
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://aware-by-design
- .github.io/CyberAIAdvent2026/img/doors/closed-13.jpg
+ .github.io/CyberAIAdvent2026/img/doors/door-13.jpg
 URL:https://aware-by-design.github.io/CyberAIAdvent2026/?day=13&mode=full
 TRANSP:TRANSPARENT
 BEGIN:VALARM
