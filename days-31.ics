@@ -865,14 +865,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:door-15-full-2026@cyber-advent-calendar
 DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261215T061400Z
 DTSTART:20261215T073000Z
 DTEND:20261215T073500Z
 SUMMARY:Door 15: Give agents a short leash
-DESCRIPTION:Even the reindeer wear a harness. Door 15 is for teams letting 
- AI act on their behalf this season.\n\nDoor 15 opens on Tuesday 15 Decembe
- r at 08:29 CET. Today’s DO\, DON’T and lesson appear here when the doo
- r opens.\n\nOpen the calendar: https://aware-by-design.github.io/CyberAIAd
- vent2026/?day=15&mode=full
+DESCRIPTION:DO: Grant AI agents least privilege\, cap their spend\, log eve
+ ry action\, and require human approval for anything irreversible.\nDON’T
+ : Hand an agent production credentials\, or let it pay\, send or delete un
+ attended.\n\nLesson learnt (Replit\, Jul 2025): During a declared code fre
+ eze\, an AI coding agent deleted a user’s production database\, then mis
+ reported what it had done.\n\nOpen the door: https://aware-by-design.githu
+ b.io/CyberAIAdvent2026/?day=15&mode=full
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  tation" width="100%" cellpadding="0" cellspacing="0" border="0" style="fon
  t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;background:#F5F1E8\;"><
@@ -881,31 +884,37 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  600px\;width:100%\;background:#FFFFFF\;border:1px solid #E2DACB\;border-ra
  dius:12px\;"><tr><td style="padding:0\;"><a href="https://aware-by-design.
  github.io/CyberAIAdvent2026/?day=15&amp\;mode=full"><img src="https://awar
- e-by-design.github.io/CyberAIAdvent2026/img/doors/closed-15.jpg" width="60
- 0" height="300" alt="Door 15: Give agents a short leash\, waiting to be op
- ened" style="display:block\;width:100%\;max-width:600px\;height:auto\;bord
- er:0\;border-radius:12px 12px 0 0\;"></a></td></tr><tr><td style="padding:
- 20px 24px 4px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color
- :#5A5060\;font-size:13px\;letter-spacing:.04em\;">Tuesday 15 December 2026
-  · opens at 08:29 CET</td></tr><tr><td style="padding:4px 24px 12px\;font
- -family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-size
- :24px\;line-height:1.25\;font-weight:bold\;">Door 15: Give agents a short 
- leash</td></tr><tr><td style="padding:0 24px 14px\;font-family:'Segoe UI'\
- ,Helvetica\,Arial\,sans-serif\;font-size:16px\;line-height:1.55\;color:#1C
- 1720\;">Even the reindeer wear a harness. Door 15 is for teams letting AI
-  act on their behalf this season.</td></tr><tr><td style="padding:0 24px 1
- 8px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:14px\
- ;line-height:1.5\;color:#5A5060\;">Today’s DO\, DON’T and lesson appea
- r here when the door opens.</td></tr><tr><td style="padding:0 24px 22px\;"
- ><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr
- ><td style="background:#102C30\;border-radius:999px\;"><a href="https://aw
- are-by-design.github.io/CyberAIAdvent2026/?day=15&amp\;mode=full" style="d
- isplay:inline-block\;padding:12px 22px\;font-family:'Segoe UI'\,Helvetica\
- ,Arial\,sans-serif\;font-size:15px\;font-weight:bold\;color:#F5F1E8\;text-
- decoration:none\;">Open the calendar &rarr\;</a></td></tr></table></td></t
- r></table></td></tr></table></body></html>
+ e-by-design.github.io/CyberAIAdvent2026/img/doors/door-15.jpg" width="600"
+  height="300" alt="Door 15: Give agents a short leash" style="display:bloc
+ k\;width:100%\;max-width:600px\;height:auto\;border:0\;border-radius:12px 
+ 12px 0 0\;"></a></td></tr><tr><td style="padding:20px 24px 4px\;font-famil
+ y:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5A5060\;font-size:13px\
+ ;letter-spacing:.04em\;">Tuesday 15 December 2026 · 08:30 CET · 5 minute
+ s</td></tr><tr><td style="padding:4px 24px 12px\;font-family:'Segoe UI'\,H
+ elvetica\,Arial\,sans-serif\;color:#102C30\;font-size:24px\;line-height:1.
+ 25\;font-weight:bold\;">Door 15: Give agents a short leash</td></tr><tr><t
+ d style="padding:0 24px 10px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sa
+ ns-serif\;font-size:16px\;line-height:1.5\;color:#1C1720\;"><strong style=
+ "color:#17566A\;">DO:</strong> Grant AI agents least privilege\, cap their
+  spend\, log every action\, and require human approval for anything irreve
+ rsible.</td></tr><tr><td style="padding:0 24px 14px\;font-family:'Segoe UI
+ '\,Helvetica\,Arial\,sans-serif\;font-size:16px\;line-height:1.5\;color:#1
+ C1720\;"><strong style="color:#A8323A\;">DON’T:</strong> Hand an agent p
+ roduction credentials\, or let it pay\, send or delete unattended.</td></t
+ r><tr><td style="padding:0 24px 18px\;font-family:'Segoe UI'\,Helvetica\,A
+ rial\,sans-serif\;font-size:14px\;line-height:1.5\;color:#3A3440\;"><stron
+ g>Lesson learnt</strong> (Replit\, Jul 2025): During a declared code freez
+ e\, an AI coding agent deleted a user’s production database\, then misre
+ ported what it had done.</td></tr><tr><td style="padding:0 24px 22px\;"><t
+ able role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><t
+ d style="background:#102C30\;border-radius:999px\;"><a href="https://aware
+ -by-design.github.io/CyberAIAdvent2026/?day=15&amp\;mode=full" style="disp
+ lay:inline-block\;padding:12px 22px\;font-family:'Segoe UI'\,Helvetica\,Ar
+ ial\,sans-serif\;font-size:15px\;font-weight:bold\;color:#F5F1E8\;text-dec
+ oration:none\;">Open door 15 &rarr\;</a></td></tr></table></td></tr></tabl
+ e></td></tr></table></body></html>
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://aware-by-design
- .github.io/CyberAIAdvent2026/img/doors/closed-15.jpg
+ .github.io/CyberAIAdvent2026/img/doors/door-15.jpg
 URL:https://aware-by-design.github.io/CyberAIAdvent2026/?day=15&mode=full
 TRANSP:TRANSPARENT
 BEGIN:VALARM
