@@ -926,14 +926,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:door-16-full-2026@cyber-advent-calendar
 DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261216T061400Z
 DTSTART:20261216T073000Z
 DTEND:20261216T073500Z
 SUMMARY:Door 16: Defaults are a gift - to attackers
-DESCRIPTION:The office lights go off for the holidays\, but some systems st
- ay online just as they came out of the box. Door 16 is for IT before the b
- reak.\n\nDoor 16 opens on Wednesday 16 December at 08:29 CET. Today’s DO
- \, DON’T and lesson appear here when the door opens.\n\nOpen the calenda
- r: https://aware-by-design.github.io/CyberAIAdvent2026/?day=16&mode=full
+DESCRIPTION:DO: Harden internet-facing systems\, patch known-exploited vuln
+ erabilities first\, and put AI services behind authentication.\nDON’T: L
+ eave VPNs\, admin panels\, databases or AI dashboards on default settings 
+ over the holidays.\n\nLesson learnt (DeepSeek\, Jan 2025): Researchers at 
+ Wiz found a publicly accessible DeepSeek database exposing chat history\, 
+ API secrets and backend details - no authentication required.\n\nOpen the 
+ door: https://aware-by-design.github.io/CyberAIAdvent2026/?day=16&mode=ful
+ l
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  tation" width="100%" cellpadding="0" cellspacing="0" border="0" style="fon
  t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;background:#F5F1E8\;"><
@@ -942,32 +946,38 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  600px\;width:100%\;background:#FFFFFF\;border:1px solid #E2DACB\;border-ra
  dius:12px\;"><tr><td style="padding:0\;"><a href="https://aware-by-design.
  github.io/CyberAIAdvent2026/?day=16&amp\;mode=full"><img src="https://awar
- e-by-design.github.io/CyberAIAdvent2026/img/doors/closed-16.jpg" width="60
- 0" height="300" alt="Door 16: Defaults are a gift - to attackers\, waiting
-  to be opened" style="display:block\;width:100%\;max-width:600px\;height:a
- uto\;border:0\;border-radius:12px 12px 0 0\;"></a></td></tr><tr><td style=
- "padding:20px 24px 4px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-ser
- if\;color:#5A5060\;font-size:13px\;letter-spacing:.04em\;">Wednesday 16 De
- cember 2026 · opens at 08:29 CET</td></tr><tr><td style="padding:4px 24px
-  12px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#102C30
- \;font-size:24px\;line-height:1.25\;font-weight:bold\;">Door 16: Defaults 
- are a gift - to attackers</td></tr><tr><td style="padding:0 24px 14px\;fon
- t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:16px\;line-he
- ight:1.55\;color:#1C1720\;">The office lights go off for the holidays\, bu
- t some systems stay online just as they came out of the box. Door 16 is f
- or IT before the break.</td></tr><tr><td style="padding:0 24px 18px\;font-
- family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:14px\;line-heig
- ht:1.5\;color:#5A5060\;">Today’s DO\, DON’T and lesson appear here whe
- n the door opens.</td></tr><tr><td style="padding:0 24px 22px\;"><table ro
- le="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style
- ="background:#102C30\;border-radius:999px\;"><a href="https://aware-by-des
- ign.github.io/CyberAIAdvent2026/?day=16&amp\;mode=full" style="display:inl
- ine-block\;padding:12px 22px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sa
- ns-serif\;font-size:15px\;font-weight:bold\;color:#F5F1E8\;text-decoration
- :none\;">Open the calendar &rarr\;</a></td></tr></table></td></tr></table>
- </td></tr></table></body></html>
+ e-by-design.github.io/CyberAIAdvent2026/img/doors/door-16.jpg" width="600"
+  height="300" alt="Door 16: Defaults are a gift - to attackers" style="dis
+ play:block\;width:100%\;max-width:600px\;height:auto\;border:0\;border-rad
+ ius:12px 12px 0 0\;"></a></td></tr><tr><td style="padding:20px 24px 4px\;f
+ ont-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5A5060\;font-s
+ ize:13px\;letter-spacing:.04em\;">Wednesday 16 December 2026 · 08:30 CET 
+ · 5 minutes</td></tr><tr><td style="padding:4px 24px 12px\;font-family:'S
+ egoe UI'\,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-size:24px\;lin
+ e-height:1.25\;font-weight:bold\;">Door 16: Defaults are a gift - to attac
+ kers</td></tr><tr><td style="padding:0 24px 10px\;font-family:'Segoe UI'\,
+ Helvetica\,Arial\,sans-serif\;font-size:16px\;line-height:1.5\;color:#1C17
+ 20\;"><strong style="color:#17566A\;">DO:</strong> Harden internet-facing 
+ systems\, patch known-exploited vulnerabilities first\, and put AI service
+ s behind authentication.</td></tr><tr><td style="padding:0 24px 14px\;font
+ -family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:16px\;line-hei
+ ght:1.5\;color:#1C1720\;"><strong style="color:#A8323A\;">DON’T:</strong
+ > Leave VPNs\, admin panels\, databases or AI dashboards on default settin
+ gs over the holidays.</td></tr><tr><td style="padding:0 24px 18px\;font-fa
+ mily:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:14px\;line-height
+ :1.5\;color:#3A3440\;"><strong>Lesson learnt</strong> (DeepSeek\, Jan 2025
+ ): Researchers at Wiz found a publicly accessible DeepSeek database exposi
+ ng chat history\, API secrets and backend details - no authentication requ
+ ired.</td></tr><tr><td style="padding:0 24px 22px\;"><table role="presenta
+ tion" cellpadding="0" cellspacing="0" border="0"><tr><td style="background
+ :#102C30\;border-radius:999px\;"><a href="https://aware-by-design.github.i
+ o/CyberAIAdvent2026/?day=16&amp\;mode=full" style="display:inline-block\;p
+ adding:12px 22px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;fo
+ nt-size:15px\;font-weight:bold\;color:#F5F1E8\;text-decoration:none\;">Ope
+ n door 16 &rarr\;</a></td></tr></table></td></tr></table></td></tr></table
+ ></body></html>
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://aware-by-design
- .github.io/CyberAIAdvent2026/img/doors/closed-16.jpg
+ .github.io/CyberAIAdvent2026/img/doors/door-16.jpg
 URL:https://aware-by-design.github.io/CyberAIAdvent2026/?day=16&mode=full
 TRANSP:TRANSPARENT
 BEGIN:VALARM
