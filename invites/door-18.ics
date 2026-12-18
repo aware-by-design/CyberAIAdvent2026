@@ -6,14 +6,17 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:door-18-single-2026@cyber-advent-calendar
 DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261218T061400Z
 DTSTART:20261218T073000Z
 DTEND:20261218T073500Z
 SUMMARY:Door 18: Urgency is not identity
-DESCRIPTION:A stressed voice\, a holiday deadline\, a request that can’t 
- wait. Door 18 is for the help desk\, December’s busiest elves.\n\nDoor 1
- 8 opens on Friday 18 December at 08:29 CET. Today’s DO\, DON’T and les
- son appear here when the door opens.\n\nOpen the calendar: https://aware-b
- y-design.github.io/CyberAIAdvent2026/?day=18
+DESCRIPTION:DO: Verify callers through a fixed process before any password\
+ , MFA or account change.\nDON’T: Reset MFA because a caller sounds right
+  - voices can be cloned and urgency can be faked.\n\nLesson learnt (Marks 
+ & Spencer\, Apr 2025): Attackers got in through social engineering involvi
+ ng a third party. M&S paused online orders for weeks and estimated a £300
+  million hit to profit.\n\nOpen the door: https://aware-by-design.github.i
+ o/CyberAIAdvent2026/?day=18
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  tation" width="100%" cellpadding="0" cellspacing="0" border="0" style="fon
  t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;background:#F5F1E8\;"><
@@ -22,31 +25,37 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  600px\;width:100%\;background:#FFFFFF\;border:1px solid #E2DACB\;border-ra
  dius:12px\;"><tr><td style="padding:0\;"><a href="https://aware-by-design.
  github.io/CyberAIAdvent2026/?day=18"><img src="https://aware-by-design.git
- hub.io/CyberAIAdvent2026/img/doors/closed-18.jpg" width="600" height="300"
-  alt="Door 18: Urgency is not identity\, waiting to be opened" style="disp
- lay:block\;width:100%\;max-width:600px\;height:auto\;border:0\;border-radi
- us:12px 12px 0 0\;"></a></td></tr><tr><td style="padding:20px 24px 4px\;fo
- nt-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5A5060\;font-si
- ze:13px\;letter-spacing:.04em\;">Friday 18 December 2026 · opens at 08:29
-  CET</td></tr><tr><td style="padding:4px 24px 12px\;font-family:'Segoe UI'
- \,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-size:24px\;line-height
- :1.25\;font-weight:bold\;">Door 18: Urgency is not identity</td></tr><tr><
- td style="padding:0 24px 14px\;font-family:'Segoe UI'\,Helvetica\,Arial\,s
- ans-serif\;font-size:16px\;line-height:1.55\;color:#1C1720\;">A stressed v
- oice\, a holiday deadline\, a request that can’t wait. Door 18 is for t
- he help desk\, December’s busiest elves.</td></tr><tr><td style="padding
- :0 24px 18px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-s
- ize:14px\;line-height:1.5\;color:#5A5060\;">Today’s DO\, DON’T and les
- son appear here when the door opens.</td></tr><tr><td style="padding:0 24p
- x 22px\;"><table role="presentation" cellpadding="0" cellspacing="0" borde
- r="0"><tr><td style="background:#102C30\;border-radius:999px\;"><a href="h
- ttps://aware-by-design.github.io/CyberAIAdvent2026/?day=18" style="display
- :inline-block\;padding:12px 22px\;font-family:'Segoe UI'\,Helvetica\,Arial
- \,sans-serif\;font-size:15px\;font-weight:bold\;color:#F5F1E8\;text-decora
- tion:none\;">Open the calendar &rarr\;</a></td></tr></table></td></tr></ta
- ble></td></tr></table></body></html>
+ hub.io/CyberAIAdvent2026/img/doors/door-18.jpg" width="600" height="300" a
+ lt="Door 18: Urgency is not identity" style="display:block\;width:100%\;ma
+ x-width:600px\;height:auto\;border:0\;border-radius:12px 12px 0 0\;"></a><
+ /td></tr><tr><td style="padding:20px 24px 4px\;font-family:'Segoe UI'\,Hel
+ vetica\,Arial\,sans-serif\;color:#5A5060\;font-size:13px\;letter-spacing:.
+ 04em\;">Friday 18 December 2026 · 08:30 CET · 5 minutes</td></tr><tr><td
+  style="padding:4px 24px 12px\;font-family:'Segoe UI'\,Helvetica\,Arial\,s
+ ans-serif\;color:#102C30\;font-size:24px\;line-height:1.25\;font-weight:bo
+ ld\;">Door 18: Urgency is not identity</td></tr><tr><td style="padding:0 2
+ 4px 10px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:
+ 16px\;line-height:1.5\;color:#1C1720\;"><strong style="color:#17566A\;">DO
+ :</strong> Verify callers through a fixed process before any password\, MF
+ A or account change.</td></tr><tr><td style="padding:0 24px 14px\;font-fam
+ ily:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:16px\;line-height:
+ 1.5\;color:#1C1720\;"><strong style="color:#A8323A\;">DON’T:</strong> Re
+ set MFA because a caller sounds right - voices can be cloned and urgency c
+ an be faked.</td></tr><tr><td style="padding:0 24px 18px\;font-family:'Seg
+ oe UI'\,Helvetica\,Arial\,sans-serif\;font-size:14px\;line-height:1.5\;col
+ or:#3A3440\;"><strong>Lesson learnt</strong> (Marks &amp\; Spencer\, Apr 2
+ 025): Attackers got in through social engineering involving a third party.
+  M&amp\;S paused online orders for weeks and estimated a £300 million hit
+  to profit.</td></tr><tr><td style="padding:0 24px 22px\;"><table role="pr
+ esentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="back
+ ground:#102C30\;border-radius:999px\;"><a href="https://aware-by-design.gi
+ thub.io/CyberAIAdvent2026/?day=18" style="display:inline-block\;padding:12
+ px 22px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:1
+ 5px\;font-weight:bold\;color:#F5F1E8\;text-decoration:none\;">Open door 18
+  &rarr\;</a></td></tr></table></td></tr></table></td></tr></table></body><
+ /html>
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://aware-by-design
- .github.io/CyberAIAdvent2026/img/doors/closed-18.jpg
+ .github.io/CyberAIAdvent2026/img/doors/door-18.jpg
 URL:https://aware-by-design.github.io/CyberAIAdvent2026/?day=18
 TRANSP:TRANSPARENT
 BEGIN:VALARM
