@@ -1112,14 +1112,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:door-19-advent-2026@cyber-advent-calendar
 DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261219T061400Z
 DTSTART:20261219T073000Z
 DTEND:20261219T073500Z
 SUMMARY:Door 19: Post later\, connect safer
-DESCRIPTION:Snowy selfies\, airport queues\, a cosy cabin. Door 19 is about
-  what your holiday posts and hotel Wi-Fi tell the world.\n\nDoor 19 opens 
- on Saturday 19 December at 08:29 CET. Today’s DO\, DON’T and lesson ap
- pear here when the door opens.\n\nOpen the calendar: https://aware-by-desi
- gn.github.io/CyberAIAdvent2026/?day=19&mode=advent
+DESCRIPTION:DO: Use your phone’s hotspot or a VPN on the road\, and keep 
+ devices locked and with you.\nDON’T: Post boarding passes\, fitness rout
+ es or “away for two weeks” in real time.\n\nLesson learnt (Le Monde 
+ ‘StravaLeaks’\, Oct 2024): Journalists tracked the movements of securi
+ ty staff protecting world leaders through their public fitness-app activit
+ y.\n\nOpen the door: https://aware-by-design.github.io/CyberAIAdvent2026/?
+ day=19&mode=advent
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  tation" width="100%" cellpadding="0" cellspacing="0" border="0" style="fon
  t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;background:#F5F1E8\;"><
@@ -1128,31 +1131,37 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  600px\;width:100%\;background:#FFFFFF\;border:1px solid #E2DACB\;border-ra
  dius:12px\;"><tr><td style="padding:0\;"><a href="https://aware-by-design.
  github.io/CyberAIAdvent2026/?day=19&amp\;mode=advent"><img src="https://aw
- are-by-design.github.io/CyberAIAdvent2026/img/doors/closed-19.jpg" width="
- 600" height="300" alt="Door 19: Post later\, connect safer\, waiting to be
-  opened" style="display:block\;width:100%\;max-width:600px\;height:auto\;b
- order:0\;border-radius:12px 12px 0 0\;"></a></td></tr><tr><td style="paddi
- ng:20px 24px 4px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;co
- lor:#5A5060\;font-size:13px\;letter-spacing:.04em\;">Saturday 19 December 
- 2026 · opens at 08:29 CET</td></tr><tr><td style="padding:4px 24px 12px\;
- font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-
- size:24px\;line-height:1.25\;font-weight:bold\;">Door 19: Post later\, con
- nect safer</td></tr><tr><td style="padding:0 24px 14px\;font-family:'Segoe
-  UI'\,Helvetica\,Arial\,sans-serif\;font-size:16px\;line-height:1.55\;colo
- r:#1C1720\;">Snowy selfies\, airport queues\, a cosy cabin. Door 19 is ab
- out what your holiday posts and hotel Wi-Fi tell the world.</td></tr><tr><
- td style="padding:0 24px 18px\;font-family:'Segoe UI'\,Helvetica\,Arial\,s
- ans-serif\;font-size:14px\;line-height:1.5\;color:#5A5060\;">Today’s DO\
- , DON’T and lesson appear here when the door opens.</td></tr><tr><td sty
- le="padding:0 24px 22px\;"><table role="presentation" cellpadding="0" cell
- spacing="0" border="0"><tr><td style="background:#102C30\;border-radius:99
- 9px\;"><a href="https://aware-by-design.github.io/CyberAIAdvent2026/?day=1
- 9&amp\;mode=advent" style="display:inline-block\;padding:12px 22px\;font-f
- amily:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:15px\;font-weigh
- t:bold\;color:#F5F1E8\;text-decoration:none\;">Open the calendar &rarr\;</
- a></td></tr></table></td></tr></table></td></tr></table></body></html>
+ are-by-design.github.io/CyberAIAdvent2026/img/doors/door-19.jpg" width="60
+ 0" height="300" alt="Door 19: Post later\, connect safer" style="display:b
+ lock\;width:100%\;max-width:600px\;height:auto\;border:0\;border-radius:12
+ px 12px 0 0\;"></a></td></tr><tr><td style="padding:20px 24px 4px\;font-fa
+ mily:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5A5060\;font-size:13
+ px\;letter-spacing:.04em\;">Saturday 19 December 2026 · 08:30 CET · 5 mi
+ nutes</td></tr><tr><td style="padding:4px 24px 12px\;font-family:'Segoe UI
+ '\,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-size:24px\;line-heigh
+ t:1.25\;font-weight:bold\;">Door 19: Post later\, connect safer</td></tr><
+ tr><td style="padding:0 24px 10px\;font-family:'Segoe UI'\,Helvetica\,Aria
+ l\,sans-serif\;font-size:16px\;line-height:1.5\;color:#1C1720\;"><strong s
+ tyle="color:#17566A\;">DO:</strong> Use your phone’s hotspot or a VPN on
+  the road\, and keep devices locked and with you.</td></tr><tr><td style="
+ padding:0 24px 14px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\
+ ;font-size:16px\;line-height:1.5\;color:#1C1720\;"><strong style="color:#A
+ 8323A\;">DON’T:</strong> Post boarding passes\, fitness routes or “awa
+ y for two weeks” in real time.</td></tr><tr><td style="padding:0 24px 18
+ px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:14px\;
+ line-height:1.5\;color:#3A3440\;"><strong>Lesson learnt</strong> (Le Monde
+  ‘StravaLeaks’\, Oct 2024): Journalists tracked the movements of secur
+ ity staff protecting world leaders through their public fitness-app activi
+ ty.</td></tr><tr><td style="padding:0 24px 22px\;"><table role="presentati
+ on" cellpadding="0" cellspacing="0" border="0"><tr><td style="background:#
+ 102C30\;border-radius:999px\;"><a href="https://aware-by-design.github.io/
+ CyberAIAdvent2026/?day=19&amp\;mode=advent" style="display:inline-block\;p
+ adding:12px 22px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;fo
+ nt-size:15px\;font-weight:bold\;color:#F5F1E8\;text-decoration:none\;">Ope
+ n door 19 &rarr\;</a></td></tr></table></td></tr></table></td></tr></table
+ ></body></html>
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://aware-by-design
- .github.io/CyberAIAdvent2026/img/doors/closed-19.jpg
+ .github.io/CyberAIAdvent2026/img/doors/door-19.jpg
 URL:https://aware-by-design.github.io/CyberAIAdvent2026/?day=19&mode=advent
 TRANSP:TRANSPARENT
 BEGIN:VALARM
