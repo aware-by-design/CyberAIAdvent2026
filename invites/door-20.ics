@@ -6,14 +6,17 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:door-20-single-2026@cyber-advent-calendar
 DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261220T061400Z
 DTSTART:20261220T073000Z
 DTEND:20261220T073500Z
 SUMMARY:Door 20: A safe word for the family
-DESCRIPTION:Christmas brings calls from family near and far. Door 20 is abo
- ut the call that sounds like family but isn’t.\n\nDoor 20 opens on Sunda
- y 20 December at 08:29 CET. Today’s DO\, DON’T and lesson appear here 
- when the door opens.\n\nOpen the calendar: https://aware-by-design.github.
- io/CyberAIAdvent2026/?day=20
+DESCRIPTION:DO: Agree a family safe word for emergency calls and messages.\
+ nDON’T: Send money on an urgent call from a “relative” or VIP - hang
+  up and call back on a known number.\n\nLesson learnt (A cloned minister\,
+  Feb 2025): Scammers cloned the voice of Defence Minister Guido Crosetto t
+ o ask business leaders for money. At least one paid about €1 million bef
+ ore police froze the funds.\n\nOpen the door: https://aware-by-design.gith
+ ub.io/CyberAIAdvent2026/?day=20
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  tation" width="100%" cellpadding="0" cellspacing="0" border="0" style="fon
  t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;background:#F5F1E8\;"><
@@ -22,31 +25,37 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  600px\;width:100%\;background:#FFFFFF\;border:1px solid #E2DACB\;border-ra
  dius:12px\;"><tr><td style="padding:0\;"><a href="https://aware-by-design.
  github.io/CyberAIAdvent2026/?day=20"><img src="https://aware-by-design.git
- hub.io/CyberAIAdvent2026/img/doors/closed-20.jpg" width="600" height="300"
-  alt="Door 20: A safe word for the family\, waiting to be opened" style="d
- isplay:block\;width:100%\;max-width:600px\;height:auto\;border:0\;border-r
- adius:12px 12px 0 0\;"></a></td></tr><tr><td style="padding:20px 24px 4px\
- ;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5A5060\;font
- -size:13px\;letter-spacing:.04em\;">Sunday 20 December 2026 · opens at 08
- :29 CET</td></tr><tr><td style="padding:4px 24px 12px\;font-family:'Segoe 
- UI'\,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-size:24px\;line-hei
- ght:1.25\;font-weight:bold\;">Door 20: A safe word for the family</td></tr
- ><tr><td style="padding:0 24px 14px\;font-family:'Segoe UI'\,Helvetica\,Ar
- ial\,sans-serif\;font-size:16px\;line-height:1.55\;color:#1C1720\;">Christ
- mas brings calls from family near and far. Door 20 is about the call that
-  sounds like family but isn’t.</td></tr><tr><td style="padding:0 24px 18
- px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:14px\;
- line-height:1.5\;color:#5A5060\;">Today’s DO\, DON’T and lesson appear
-  here when the door opens.</td></tr><tr><td style="padding:0 24px 22px\;">
- <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
- <td style="background:#102C30\;border-radius:999px\;"><a href="https://awa
- re-by-design.github.io/CyberAIAdvent2026/?day=20" style="display:inline-bl
- ock\;padding:12px 22px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-ser
- if\;font-size:15px\;font-weight:bold\;color:#F5F1E8\;text-decoration:none\
- ;">Open the calendar &rarr\;</a></td></tr></table></td></tr></table></td><
- /tr></table></body></html>
+ hub.io/CyberAIAdvent2026/img/doors/door-20.jpg" width="600" height="300" a
+ lt="Door 20: A safe word for the family" style="display:block\;width:100%\
+ ;max-width:600px\;height:auto\;border:0\;border-radius:12px 12px 0 0\;"></
+ a></td></tr><tr><td style="padding:20px 24px 4px\;font-family:'Segoe UI'\,
+ Helvetica\,Arial\,sans-serif\;color:#5A5060\;font-size:13px\;letter-spacin
+ g:.04em\;">Sunday 20 December 2026 · 08:30 CET · 5 minutes</td></tr><tr>
+ <td style="padding:4px 24px 12px\;font-family:'Segoe UI'\,Helvetica\,Arial
+ \,sans-serif\;color:#102C30\;font-size:24px\;line-height:1.25\;font-weight
+ :bold\;">Door 20: A safe word for the family</td></tr><tr><td style="paddi
+ ng:0 24px 10px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font
+ -size:16px\;line-height:1.5\;color:#1C1720\;"><strong style="color:#17566A
+ \;">DO:</strong> Agree a family safe word for emergency calls and messages
+ .</td></tr><tr><td style="padding:0 24px 14px\;font-family:'Segoe UI'\,Hel
+ vetica\,Arial\,sans-serif\;font-size:16px\;line-height:1.5\;color:#1C1720\
+ ;"><strong style="color:#A8323A\;">DON’T:</strong> Send money on an urge
+ nt call from a “relative” or VIP - hang up and call back on a known nu
+ mber.</td></tr><tr><td style="padding:0 24px 18px\;font-family:'Segoe UI'\
+ ,Helvetica\,Arial\,sans-serif\;font-size:14px\;line-height:1.5\;color:#3A3
+ 440\;"><strong>Lesson learnt</strong> (A cloned minister\, Feb 2025): Scam
+ mers cloned the voice of Defence Minister Guido Crosetto to ask business l
+ eaders for money. At least one paid about €1 million before police froze
+  the funds.</td></tr><tr><td style="padding:0 24px 22px\;"><table role="pr
+ esentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="back
+ ground:#102C30\;border-radius:999px\;"><a href="https://aware-by-design.gi
+ thub.io/CyberAIAdvent2026/?day=20" style="display:inline-block\;padding:12
+ px 22px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:1
+ 5px\;font-weight:bold\;color:#F5F1E8\;text-decoration:none\;">Open door 20
+  &rarr\;</a></td></tr></table></td></tr></table></td></tr></table></body><
+ /html>
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://aware-by-design
- .github.io/CyberAIAdvent2026/img/doors/closed-20.jpg
+ .github.io/CyberAIAdvent2026/img/doors/door-20.jpg
 URL:https://aware-by-design.github.io/CyberAIAdvent2026/?day=20
 TRANSP:TRANSPARENT
 BEGIN:VALARM
