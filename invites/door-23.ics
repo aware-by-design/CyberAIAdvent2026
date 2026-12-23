@@ -6,14 +6,17 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:door-23-single-2026@cyber-advent-calendar
 DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261223T061400Z
 DTSTART:20261223T073000Z
 DTEND:20261223T073500Z
 SUMMARY:Door 23: Read the AI small print
-DESCRIPTION:That free AI tool looks like a lovely present. Door 23 reads th
- e gift tag\, the terms and the small print.\n\nDoor 23 opens on Wednesday 
- 23 December at 08:29 CET. Today’s DO\, DON’T and lesson appear here wh
- en the door opens.\n\nOpen the calendar: https://aware-by-design.github.io
- /CyberAIAdvent2026/?day=23
+DESCRIPTION:DO: Ask every vendor: is our data used for training\, where is 
+ it stored\, and who are the sub-processors?\nDON’T: Approve tools on cli
+ ck-through terms without a security and privacy review.\n\nLesson learnt (
+ MOVEit\, May 2023): A zero-day in a widely used file-transfer product let 
+ the Cl0p gang steal data from thousands of organisations - many hit throug
+ h their suppliers.\n\nOpen the door: https://aware-by-design.github.io/Cyb
+ erAIAdvent2026/?day=23
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  tation" width="100%" cellpadding="0" cellspacing="0" border="0" style="fon
  t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;background:#F5F1E8\;"><
@@ -22,31 +25,36 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  600px\;width:100%\;background:#FFFFFF\;border:1px solid #E2DACB\;border-ra
  dius:12px\;"><tr><td style="padding:0\;"><a href="https://aware-by-design.
  github.io/CyberAIAdvent2026/?day=23"><img src="https://aware-by-design.git
- hub.io/CyberAIAdvent2026/img/doors/closed-23.jpg" width="600" height="300"
-  alt="Door 23: Read the AI small print\, waiting to be opened" style="disp
- lay:block\;width:100%\;max-width:600px\;height:auto\;border:0\;border-radi
- us:12px 12px 0 0\;"></a></td></tr><tr><td style="padding:20px 24px 4px\;fo
- nt-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5A5060\;font-si
- ze:13px\;letter-spacing:.04em\;">Wednesday 23 December 2026 · opens at 08
- :29 CET</td></tr><tr><td style="padding:4px 24px 12px\;font-family:'Segoe 
- UI'\,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-size:24px\;line-hei
- ght:1.25\;font-weight:bold\;">Door 23: Read the AI small print</td></tr><t
- r><td style="padding:0 24px 14px\;font-family:'Segoe UI'\,Helvetica\,Arial
- \,sans-serif\;font-size:16px\;line-height:1.55\;color:#1C1720\;">That free
-  AI tool looks like a lovely present. Door 23 reads the gift tag\, the te
- rms and the small print.</td></tr><tr><td style="padding:0 24px 18px\;font
- -family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:14px\;line-hei
- ght:1.5\;color:#5A5060\;">Today’s DO\, DON’T and lesson appear here wh
- en the door opens.</td></tr><tr><td style="padding:0 24px 22px\;"><table r
- ole="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td styl
- e="background:#102C30\;border-radius:999px\;"><a href="https://aware-by-de
- sign.github.io/CyberAIAdvent2026/?day=23" style="display:inline-block\;pad
- ding:12px 22px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font
- -size:15px\;font-weight:bold\;color:#F5F1E8\;text-decoration:none\;">Open 
- the calendar &rarr\;</a></td></tr></table></td></tr></table></td></tr></ta
- ble></body></html>
+ hub.io/CyberAIAdvent2026/img/doors/door-23.jpg" width="600" height="300" a
+ lt="Door 23: Read the AI small print" style="display:block\;width:100%\;ma
+ x-width:600px\;height:auto\;border:0\;border-radius:12px 12px 0 0\;"></a><
+ /td></tr><tr><td style="padding:20px 24px 4px\;font-family:'Segoe UI'\,Hel
+ vetica\,Arial\,sans-serif\;color:#5A5060\;font-size:13px\;letter-spacing:.
+ 04em\;">Wednesday 23 December 2026 · 08:30 CET · 5 minutes</td></tr><tr>
+ <td style="padding:4px 24px 12px\;font-family:'Segoe UI'\,Helvetica\,Arial
+ \,sans-serif\;color:#102C30\;font-size:24px\;line-height:1.25\;font-weight
+ :bold\;">Door 23: Read the AI small print</td></tr><tr><td style="padding:
+ 0 24px 10px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-si
+ ze:16px\;line-height:1.5\;color:#1C1720\;"><strong style="color:#17566A\;"
+ >DO:</strong> Ask every vendor: is our data used for training\, where is i
+ t stored\, and who are the sub-processors?</td></tr><tr><td style="padding
+ :0 24px 14px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-s
+ ize:16px\;line-height:1.5\;color:#1C1720\;"><strong style="color:#A8323A\;
+ ">DON’T:</strong> Approve tools on click-through terms without a securit
+ y and privacy review.</td></tr><tr><td style="padding:0 24px 18px\;font-fa
+ mily:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:14px\;line-height
+ :1.5\;color:#3A3440\;"><strong>Lesson learnt</strong> (MOVEit\, May 2023):
+  A zero-day in a widely used file-transfer product let the Cl0p gang steal
+  data from thousands of organisations - many hit through their suppliers.<
+ /td></tr><tr><td style="padding:0 24px 22px\;"><table role="presentation" 
+ cellpadding="0" cellspacing="0" border="0"><tr><td style="background:#102C
+ 30\;border-radius:999px\;"><a href="https://aware-by-design.github.io/Cybe
+ rAIAdvent2026/?day=23" style="display:inline-block\;padding:12px 22px\;fon
+ t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:15px\;font-we
+ ight:bold\;color:#F5F1E8\;text-decoration:none\;">Open door 23 &rarr\;</a>
+ </td></tr></table></td></tr></table></td></tr></table></body></html>
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://aware-by-design
- .github.io/CyberAIAdvent2026/img/doors/closed-23.jpg
+ .github.io/CyberAIAdvent2026/img/doors/door-23.jpg
 URL:https://aware-by-design.github.io/CyberAIAdvent2026/?day=23
 TRANSP:TRANSPARENT
 BEGIN:VALARM
