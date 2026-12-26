@@ -1538,14 +1538,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:door-26-full-2026@cyber-advent-calendar
 DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261226T061400Z
 DTSTART:20261226T073000Z
 DTEND:20261226T073500Z
 SUMMARY:Door 26: New gadget\, clean slate
-DESCRIPTION:A shiny new phone under the tree\, an old one in the drawer. Do
- or 26 is about welcoming one and saying goodbye to the other.\n\nDoor 26 o
- pens on Saturday 26 December at 08:29 CET. Today’s DO\, DON’T and less
- on appear here when the door opens.\n\nOpen the calendar: https://aware-by
- -design.github.io/CyberAIAdvent2026/?day=26&mode=full
+DESCRIPTION:DO: Update new devices first\, set a strong screen lock\, and r
+ eview AI-feature and microphone settings.\nDON’T: Sell or hand down old 
+ phones and laptops before backing up and factory-resetting.\n\nLesson lear
+ nt (Microsoft Recall\, Jun 2024): After researchers showed the AI screensh
+ ot feature stored data in an easily readable database\, Microsoft delayed 
+ it and relaunched it as opt-in with encryption.\n\nOpen the door: https://
+ aware-by-design.github.io/CyberAIAdvent2026/?day=26&mode=full
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  tation" width="100%" cellpadding="0" cellspacing="0" border="0" style="fon
  t-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;background:#F5F1E8\;"><
@@ -1554,31 +1557,37 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><table role="presen
  600px\;width:100%\;background:#FFFFFF\;border:1px solid #E2DACB\;border-ra
  dius:12px\;"><tr><td style="padding:0\;"><a href="https://aware-by-design.
  github.io/CyberAIAdvent2026/?day=26&amp\;mode=full"><img src="https://awar
- e-by-design.github.io/CyberAIAdvent2026/img/doors/closed-26.jpg" width="60
- 0" height="300" alt="Door 26: New gadget\, clean slate\, waiting to be ope
- ned" style="display:block\;width:100%\;max-width:600px\;height:auto\;borde
- r:0\;border-radius:12px 12px 0 0\;"></a></td></tr><tr><td style="padding:2
- 0px 24px 4px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:
- #5A5060\;font-size:13px\;letter-spacing:.04em\;">Saturday 26 December 2026
-  · opens at 08:29 CET</td></tr><tr><td style="padding:4px 24px 12px\;font
- -family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#102C30\;font-size
- :24px\;line-height:1.25\;font-weight:bold\;">Door 26: New gadget\, clean s
- late</td></tr><tr><td style="padding:0 24px 14px\;font-family:'Segoe UI'\,
- Helvetica\,Arial\,sans-serif\;font-size:16px\;line-height:1.55\;color:#1C1
- 720\;">A shiny new phone under the tree\, an old one in the drawer. Door 
- 26 is about welcoming one and saying goodbye to the other.</td></tr><tr><t
- d style="padding:0 24px 18px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sa
- ns-serif\;font-size:14px\;line-height:1.5\;color:#5A5060\;">Today’s DO\,
-  DON’T and lesson appear here when the door opens.</td></tr><tr><td styl
- e="padding:0 24px 22px\;"><table role="presentation" cellpadding="0" cells
- pacing="0" border="0"><tr><td style="background:#102C30\;border-radius:999
- px\;"><a href="https://aware-by-design.github.io/CyberAIAdvent2026/?day=26
- &amp\;mode=full" style="display:inline-block\;padding:12px 22px\;font-fami
- ly:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-size:15px\;font-weight:b
- old\;color:#F5F1E8\;text-decoration:none\;">Open the calendar &rarr\;</a><
- /td></tr></table></td></tr></table></td></tr></table></body></html>
+ e-by-design.github.io/CyberAIAdvent2026/img/doors/door-26.jpg" width="600"
+  height="300" alt="Door 26: New gadget\, clean slate" style="display:block
+ \;width:100%\;max-width:600px\;height:auto\;border:0\;border-radius:12px 1
+ 2px 0 0\;"></a></td></tr><tr><td style="padding:20px 24px 4px\;font-family
+ :'Segoe UI'\,Helvetica\,Arial\,sans-serif\;color:#5A5060\;font-size:13px\;
+ letter-spacing:.04em\;">Saturday 26 December 2026 · 08:30 CET · 5 minute
+ s</td></tr><tr><td style="padding:4px 24px 12px\;font-family:'Segoe UI'\,H
+ elvetica\,Arial\,sans-serif\;color:#102C30\;font-size:24px\;line-height:1.
+ 25\;font-weight:bold\;">Door 26: New gadget\, clean slate</td></tr><tr><td
+  style="padding:0 24px 10px\;font-family:'Segoe UI'\,Helvetica\,Arial\,san
+ s-serif\;font-size:16px\;line-height:1.5\;color:#1C1720\;"><strong style="
+ color:#17566A\;">DO:</strong> Update new devices first\, set a strong scre
+ en lock\, and review AI-feature and microphone settings.</td></tr><tr><td 
+ style="padding:0 24px 14px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans
+ -serif\;font-size:16px\;line-height:1.5\;color:#1C1720\;"><strong style="c
+ olor:#A8323A\;">DON’T:</strong> Sell or hand down old phones and laptops
+  before backing up and factory-resetting.</td></tr><tr><td style="padding:
+ 0 24px 18px\;font-family:'Segoe UI'\,Helvetica\,Arial\,sans-serif\;font-si
+ ze:14px\;line-height:1.5\;color:#3A3440\;"><strong>Lesson learnt</strong> 
+ (Microsoft Recall\, Jun 2024): After researchers showed the AI screenshot 
+ feature stored data in an easily readable database\, Microsoft delayed it 
+ and relaunched it as opt-in with encryption.</td></tr><tr><td style="paddi
+ ng:0 24px 22px\;"><table role="presentation" cellpadding="0" cellspacing="
+ 0" border="0"><tr><td style="background:#102C30\;border-radius:999px\;"><a
+  href="https://aware-by-design.github.io/CyberAIAdvent2026/?day=26&amp\;mo
+ de=full" style="display:inline-block\;padding:12px 22px\;font-family:'Sego
+ e UI'\,Helvetica\,Arial\,sans-serif\;font-size:15px\;font-weight:bold\;col
+ or:#F5F1E8\;text-decoration:none\;">Open door 26 &rarr\;</a></td></tr></ta
+ ble></td></tr></table></td></tr></table></body></html>
 IMAGE;VALUE=URI;DISPLAY=FULLSIZE;FMTTYPE=image/jpeg:https://aware-by-design
- .github.io/CyberAIAdvent2026/img/doors/closed-26.jpg
+ .github.io/CyberAIAdvent2026/img/doors/door-26.jpg
 URL:https://aware-by-design.github.io/CyberAIAdvent2026/?day=26&mode=full
 TRANSP:TRANSPARENT
 BEGIN:VALARM
